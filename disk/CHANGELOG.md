@@ -2,6 +2,23 @@
 
 All notable changes to the Disk & storage module. Versions are independent of the app's.
 
+## 2.1.1
+
+- **The module now lives in its own repository** and is installed rather than
+  shipped: [FireStarsSoft/Bored-Manager-Disk](https://github.com/FireStarsSoft/Bored-Manager-Disk).
+  Bored Manager 0.4.3 is the first release that does not bundle it - get it
+  from Settings → Modules (the official list, `FireStarsSoft/Bored-Manager-Disk`, or the
+  release zip). An install that already has the bundled version keeps working
+  untouched across the app update, and updating to 2.1.1 keeps its history
+  and its File systems widget setting: nothing about the module's behaviour,
+  manifest ids or stored shapes changed here.
+- README: an Installing section, since the module is no longer in the app
+  download, and a link back to the repository.
+- `minAppVersion` corrected to **0.4.0**. The manifest said `0.0.1`, but 2.1.0
+  gates the per-process I/O sweep on `ctx.streamActive`, which the app only
+  provides from 0.4.0. On anything older the install passed the version gate
+  and then threw during activation.
+
 ## 2.1.0
 
 - The per-process I/O sweep no longer runs for a surface that does not show it.

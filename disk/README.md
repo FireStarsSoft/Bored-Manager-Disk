@@ -2,6 +2,21 @@
 
 Two very different questions on one page: how much the disks are doing right now, and how they are laid out and how full they are. The two run on separate intervals, because one changes every second and the other every few minutes.
 
+## Installing
+
+This module is not part of the app download. Install it from **Settings →
+Modules**, by any of:
+
+- **Official list** - pick *Disk & storage* from the list the app ships;
+- **GitHub repo** - `FireStarsSoft/Bored-Manager-Disk`, which installs the latest
+  release;
+- **From file** - the `disk-<version>.zip` attached to a
+  [release](https://github.com/FireStarsSoft/Bored-Manager-Disk/releases).
+
+It needs Bored Manager **0.4.0** or newer and installs switched **on**. Source,
+issues and changelog live in
+[FireStarsSoft/Bored-Manager-Disk](https://github.com/FireStarsSoft/Bored-Manager-Disk).
+
 ## What it adds
 
 | Where | What |
