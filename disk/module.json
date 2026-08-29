@@ -2,7 +2,7 @@
   "apiVersion": 2,
   "id": "disk",
   "name": "Disk & storage",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "Throughput, IOPS, latency and utilisation per block device, every disk and partition on the machine, file system usage with inodes, and I/O per process.",
   "author": "Bored Manager",
   "minAppVersion": "0.4.0",
@@ -10,16 +10,55 @@
     "main": "main/index.ts"
   },
   "pages": [
-    { "id": "devices", "label": "Devices", "icon": "HardDrive", "order": 30 },
-    { "id": "filesystems", "label": "File systems", "icon": "FolderTree", "order": 31 }
+    {
+      "id": "devices",
+      "label": "Devices",
+      "icon": "HardDrive",
+      "order": 30
+    },
+    {
+      "id": "filesystems",
+      "label": "File systems",
+      "icon": "FolderTree",
+      "order": 31
+    }
   ],
-  "widgets": [{ "id": "filesystems", "label": "File systems", "order": 20 }],
+  "widgets": [
+    {
+      "id": "filesystems",
+      "label": "File systems",
+      "order": 20
+    }
+  ],
   "streams": [
-    { "event": "snapshot", "kind": "latest" },
-    { "event": "series", "kind": "series" },
-    { "event": "storage", "kind": "latest" }
+    {
+      "event": "snapshot",
+      "kind": "latest"
+    },
+    {
+      "event": "series",
+      "kind": "series"
+    },
+    {
+      "event": "storage",
+      "kind": "latest"
+    }
   ],
   "methods": [],
+  "storage": {
+    "config": {
+      "maxKB": 512
+    },
+    "hostData": {
+      "maxKB": 512
+    },
+    "history": {
+      "streams": [
+        "disk"
+      ],
+      "maxMB": 32
+    }
+  },
   "fastInterval": "disk",
   "slowInterval": "storage"
 }
