@@ -1,6 +1,6 @@
 # Disk & storage
 
-Two very different questions on one page: how much the disks are doing right now, and how they are laid out and how full they are. The two run on separate intervals, because one changes every second and the other every few minutes.
+Monitor live disk activity and the block-device inventory on **Devices**, and mount usage and capacity on **File systems**. Fast disk readings and slow storage inventory run on separate intervals.
 
 ## Installing
 
@@ -60,7 +60,7 @@ Without root, `/proc/PID/io` is only readable for the connecting user's own proc
 |---|---|
 | Update intervals → **Disk & storage** (fast) | how often throughput, IOPS and per-process I/O are read |
 | Update intervals → **Disk & storage** (slow) | how often df, inodes and lsblk are re-read; `Manual only` reads them once and then only on request |
-| Data collection → **Per-process disk I/O** | `While tab is open` (default), `Always` or `Off`. "While tab is open" means the **Devices** page specifically: the File systems page and the Overview card read only the slow storage stream, so neither starts this sweep. |
+| Data collection → **Disk detail collector** | `While page/card is visible` (default), `Always` or `Off`. This gates the module's fast disk readings, including per-process I/O. Visible means the **Devices** page specifically: the File systems page and the Overview card read only the slow storage stream, so neither starts this sweep. |
 | Overview → **File systems** | whether the Overview widget is shown |
 | Data & storage | whether the `disk` history stream is written, and for how long |
 
